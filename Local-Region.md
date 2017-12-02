@@ -1,0 +1,10 @@
+A Local Region is Region bounded between two points. Is essentially a rectangle with its own flags and its own properties. Since is limited it has some unique properties that are described below
+
+### POINTS ###
+A Local Region has 2 points that defines its bounds. These points can be set using the Region Selector while creating the Region or using the [/rg expand](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-expand) command if they are already set
+
+### PRIORITY ###
+A Local Region can have a priority in order to determine wich Region has to handle events if 2 or more Regions overlaps. The region priority can be set using the [/rg priority](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-priority) command
+
+### TELEPORT LOCATION ###
+A Local Region can have a Teleport Location, so when players use the [/rg tp](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-tp)command they will be teleported at this location. You can disable players from teleporting to the Teleport Location of the Region setting the **`cantp`** flag to false

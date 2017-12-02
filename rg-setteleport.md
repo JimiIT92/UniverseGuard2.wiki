@@ -3,7 +3,7 @@
 Set the teleport location of the current editing Region
 
 ### COMMAND SYNTAX ###
-`/rg teleport <x> <y> <z>`
+`/rg setteleport <x> <y> <z>`
 
 ### COMMAND USAGE ###
 

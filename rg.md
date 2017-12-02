@@ -5,6 +5,9 @@ Get the Region Selector item
 ### COMMAND SYNTAX ###
 `/rg`
 
+### COMMAND USAGE ###
+
+Get the Region Selector
 ### PERMISSION ###
 You must have the **ALL** permission to run this command
 

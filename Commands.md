@@ -3,23 +3,42 @@ Commands are essentials to run all the functions of the plugin. Here you can fin
 
 ***
 **/rg**
+
 **/rg save**
+
 **/rg name**
+
 **/rg flag**
+
 **/rg edit**
+
 **/rg delete**
+
 **/rg info**
+
 **/rg priority**
+
 **/rg setteleport**
+
 **/rg setspawn**
+
 **/rg tp**
+
 **/rg spawn**
+
 **/rg list**
+
 **/rg add**
+
 **/rg remove**
+
 **/rg help**
+
 **/rg gamemode**
+
 **/rg command**
+
 **/rg expand**
+
 **/rg flaginfo**
 ***

@@ -1,0 +1,1 @@
+A Global Region is a Region that defines flags and properties for an entire dimension. If at a location there isn't a Local Region, than the GlobalRegion will handle events in that point. Currently you can't define a Global Region in game since they are auto-generated once the server starts. Since it acts globally in the world it has no specific properties.

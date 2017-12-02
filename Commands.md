@@ -2,43 +2,43 @@ Commands are essentials to run all the functions of the plugin. Here you can fin
 
 
 ***
-**/rg**
+**[/rg](https://github.com/JimiIT92/UniverseGuard2/wiki/rg)**
 
-**/rg save**
+**[/rg save](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-save)**
 
-**/rg name**
+**[/rg name](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-name)**
 
-**/rg flag**
+**[/rg flag](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-flag)**
 
-**/rg edit**
+**[/rg edit](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-edit)**
 
-**/rg delete**
+**[/rg delete](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-delete)**
 
-**/rg info**
+**[/rg info](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-info)**
 
-**/rg priority**
+**[/rg priority](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-priority)**
 
-**/rg setteleport**
+**[/rg setteleport](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-setteleport)**
 
-**/rg setspawn**
+**[/rg setspawn](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-setspawn)**
 
-**/rg tp**
+**[/rg tp](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-tp)**
 
-**/rg spawn**
+**[/rg spawn](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-spawn)**
 
-**/rg list**
+**[/rg list](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-list)**
 
-**/rg add**
+**[/rg add](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-add)**
 
-**/rg remove**
+**[/rg remove](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-remove)**
 
-**/rg help**
+**[/rg help](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-help)**
 
-**/rg gamemode**
+**[/rg gamemode](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-gamemode)**
 
-**/rg command**
+**[/rg command](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-command)**
 
-**/rg expand**
+**[/rg expand](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-expand)**
 
-**/rg flaginfo**
+**[/rg flaginfo](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-flaginfo)**
 ***

@@ -7,7 +7,7 @@ Teleport the player to the spawn location of a Region
 
 ### COMMAND USAGE ###
 
-Teleport the player to the spawn location of a Region. You can disallow players from doing that by setting the `**canspawn**` flag to false for that Region.
+Teleport the player to the spawn location of a Region. You can disallow players from doing that by setting the **canspawn** flag to false for that Region.
 ### PERMISSION ###
 Everyone run this command
 

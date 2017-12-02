@@ -6,7 +6,7 @@ Universe Guard 2, also called UniverseGuard, is a Sponge plugin that allows you 
 ### WHY SHOULD I NEED THIS? ###
 Because this will allows you to protect some areas of your Minecraft Server World, so if you want to avoid players doing some things, like breaking blocks or burn everything, this is the plugin you're looking for!
 ***
-### BUT THERE ARE OTHER PLUGINS LIKE THIS ###
+### BUT THERE ARE OTHER PLUGINS LIKE THIS... ###
 Of course I don't want to miscredit the great work of other developers. This is just an alternative to other similar plugins and you're not forced to use it if you don't want to for any reason.
 ***
 ### OK, YOU GOT ME. WHERE CAN I DOWNLOAD UNIVERSE GUARD 2? ###

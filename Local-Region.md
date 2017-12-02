@@ -1,10 +1,16 @@
-A Local Region is Region bounded between two points. Is essentially a rectangle with its own flags and its own properties. Since is limited it has some unique properties that are described below
+A Local Region is Region bounded between two points. Is essentially a rectangle with its own flags and its own properties. Since is limited it has some unique properties that are described below.
 
 ### POINTS ###
-A Local Region has 2 points that defines its bounds. These points can be set using the Region Selector while creating the Region or using the [/rg expand](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-expand) command if they are already set
+A Local Region has 2 points that defines its bounds. These points can be set using the Region Selector while creating the Region or using the [/rg expand](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-expand) command if they are already set.
 
 ### PRIORITY ###
-A Local Region can have a priority in order to determine wich Region has to handle events if 2 or more Regions overlaps. The region priority can be set using the [/rg priority](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-priority) command
+A Local Region can have a priority in order to determine wich Region has to handle events if 2 or more Regions overlaps. The region priority can be set using the [/rg priority](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-priority) command.
 
 ### TELEPORT LOCATION ###
-A Local Region can have a Teleport Location, so when players use the [/rg tp](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-tp)command they will be teleported at this location. You can disable players from teleporting to the Teleport Location of the Region setting the **`cantp`** flag to false
+A Local Region can have a Teleport Location, so when players use the [/rg tp](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-tp) command they will be teleported at this location. You can disable players from teleporting to the Teleport Location of the Region setting the **`cantp`** flag to false.
+
+### SPAWN LOCATION ###
+A Local Region can have a Spawn Location, so when players use the [/rg spawn](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-spawn) command they will be teleported at this location. You can disable players from teleporting to the Spawn Location of the Region setting the **`canspawn`** flag to false.
+
+### MEMBERS ###
+A Local Region can be held by some players, meaning that they will have all permissions inside that Region. This is useful if you want to make private Regions. You can add a member to a Region using the [/rg add](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-add) command or remove it using the [/rg remove](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-remove) command.

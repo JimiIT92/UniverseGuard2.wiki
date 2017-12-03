@@ -1,4 +1,4 @@
-### PLACE ###
+### HUNGER ###
 
 This flag will handle the hunger consume inside the Region
 ### DEFAULT VALUE ###

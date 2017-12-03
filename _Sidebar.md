@@ -73,3 +73,4 @@
 ### [Regions](https://github.com/JimiIT92/UniverseGuard2/wiki/region)
 * [Local Region](https://github.com/JimiIT92/UniverseGuard2/wiki/Local-Region)
 * [Global Region](https://github.com/JimiIT92/UniverseGuard2/wiki/Global-Region)
+### [Converting old Regions](https://github.com/JimiIT92/UniverseGuard2/wiki/Converting-old-Regions)

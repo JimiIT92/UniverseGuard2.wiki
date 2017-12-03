@@ -1,4 +1,4 @@
-### PLACE ###
+### FALL DAMAGE ###
 
 This flag will handle the damage taken by falling inside the Region
 ### DEFAULT VALUE ###

@@ -7,7 +7,7 @@ Shows informations about a Region
 
 ### COMMAND USAGE ###
 
-Shows informations about a Region. You can choose what to show by using the flags `**hideflags**, **hidemembers**, **hidelocation**`. Check the respective Flag page to see what these flag does
+Shows informations about a Region. You can choose what to show by using the flags **`hideflags`**, **`hidemembers`**, **`hidelocation`**. Check the respective Flag page to see what these flag does
 ### PERMISSION ###
 Everyone can run this command
 

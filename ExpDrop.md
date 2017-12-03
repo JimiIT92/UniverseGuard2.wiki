@@ -1,4 +1,4 @@
-### EXPDROP ###
+### EXP DROP ###
 
 This flag will handle the experience drop from entities inside the Region
 ### DEFAULT VALUE ###

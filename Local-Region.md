@@ -14,3 +14,11 @@ A Local Region can have a Spawn Location, so when players use the [/rg spawn](ht
 
 ### MEMBERS ###
 A Local Region can be held by some players, meaning that they will have all permissions inside that Region. This is useful if you want to make private Regions. You can add a member to a Region using the [/rg add](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-add) command or remove it using the [/rg remove](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-remove) command.
+
+### HOW TO CREATE A LOCAL REGION ###
+If you want to create a Local Region than you must follow these steps:
+
+* Get the Region Selector, if you don't have it yet, by using the **`/rg`** command
+* With the Region Selector in you hand use the Left mouse click to select the first point and the Right mouse click to select the second point. You can select the same point twice if you want to. Also, you can expand the selection by using the **`[/rg expand](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-expand)`** command.
+* Optionally you can set the Region properties using different [commands](https://github.com/JimiIT92/UniverseGuard2/wiki/commands) or set the [Region Flags](https://github.com/JimiIT92/UniverseGuard2/wiki/Flags) using the **`[/rg flag](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-flag)`** command
+* When you are done, you must type the **`/rg save`** command to save your Region

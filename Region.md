@@ -1,6 +1,6 @@
 A Region is an area of the world that has its own flags and its own properties. There are currently two types of Regions:
-*  **_Local Region_**: a Region bounded between two points. Is essentially a rectangle with its own flags and its own properties. Since is limited it has some unique properties that can be found in the Local Region page
-* **_Global Region_**: a Region that defines flags and properties for an entire dimension. If at a location there isn't a Local Region, than the GlobalRegion will handle events in that point. Currently you can't define a Global Region in game since they are auto-generated once the server starts
+*  **_[Local Region](https://github.com/JimiIT92/UniverseGuard2/wiki/Local-Region)_**: a Region bounded between two points. Is essentially a rectangle with its own flags and its own properties. Since is limited it has some unique properties that can be found in the Local Region page
+* **_[Global Region](https://github.com/JimiIT92/UniverseGuard2/wiki/Global-Region)_**: a Region that defines flags and properties for an entire dimension. If at a location there isn't a Local Region, than the GlobalRegion will handle events in that point. Currently you can't define a Global Region in game since they are auto-generated once the server starts
 
 
 ***

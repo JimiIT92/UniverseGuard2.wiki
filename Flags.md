@@ -124,10 +124,10 @@ There you can set one of these:
 
 You can allow or disable a mob spawning in your Region by using the **`/rg flag mobspawn`** command. 
 
-You can allow or disable a players making damage to a mob in your Region by using the **`/rg flag mobpve` command. 
+You can allow or disable a players making damage to a mob in your Region by using the **`/rg flag mobpve`** command. 
 
-You can allow or disable a mob dealing damage to players in your Region by using the **`/rg flag mobdamage` command. 
+You can allow or disable a mob dealing damage to players in your Region by using the **`/rg flag mobdamage`** command. 
 
-You can allow or disable a mob drop items on death in your Region by using the **`/rg flag mobdrop` command. 
+You can allow or disable a mob drop items on death in your Region by using the **`/rg flag mobdrop`** command. 
 
 There isn't a list to choose from in this case, you can specify whatever entity you want. To specify a mob just type it's name or it's id. This has been done so non-vanilla entities can be handled as well.

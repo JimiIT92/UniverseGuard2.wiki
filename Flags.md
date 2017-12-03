@@ -71,7 +71,7 @@ You can set simple flags in your Region by using the **`/rg flag flag`** command
 **[sendchat](https://github.com/JimiIT92/UniverseGuard2/wiki/sendchat)**
 
 ### INTERACTS FLAGS ###
-You can allow or disable an interaction with some blocks in your Region by using the **`/rg flag interact` command. There you can set one of these:
+You can allow or disable an interaction with some blocks in your Region by using the **`/rg flag interact`** command. There you can set one of these:
 
 **[craftingtable](https://github.com/JimiIT92/UniverseGuard2/wiki/craftingtable)**
 
@@ -92,9 +92,9 @@ You can allow or disable an interaction with some blocks in your Region by using
 **[furnace](https://github.com/JimiIT92/UniverseGuard2/wiki/furnace)**
 
 ### VEHICLE FLAGS ###
-You can allow or disable placing a vehicle in your Region by using the **`/rg flag vehicleplace` command. 
+You can allow or disable placing a vehicle in your Region by using the **`/rg flag vehicleplace`** command. 
 
-You can also allow or disable breaking a vehicle in your Region by using the **`/rg flag vehicledestroy` command. 
+You can also allow or disable breaking a vehicle in your Region by using the **`/rg flag vehicledestroy`** command. 
 
 There you can set one of these:
 
@@ -104,9 +104,9 @@ There you can set one of these:
 
 ### EXPLOSIONS FLAGS ###
 
-You can let or deny explosions make damage to entities in your Region by using the **`/rg flag explosiondamage` command. 
+You can let or deny explosions make damage to entities in your Region by using the **`/rg flag explosiondamage`** command. 
 
-You can also let or deny explosions breaking blocks in your Region by using the **`/rg flag explosiondestroy` command. 
+You can also let or deny explosions breaking blocks in your Region by using the **`/rg flag explosiondestroy`** command. 
 
 There you can set one of these:
 
@@ -122,7 +122,7 @@ There you can set one of these:
 
 ### MOB FLAGS ###
 
-You can allow or disable a mob spawning in your Region by using the **`/rg flag mobspawn` command. 
+You can allow or disable a mob spawning in your Region by using the **`/rg flag mobspawn`** command. 
 
 You can allow or disable a players making damage to a mob in your Region by using the **`/rg flag mobpve` command. 
 

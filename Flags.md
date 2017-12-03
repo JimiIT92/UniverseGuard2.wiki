@@ -2,7 +2,7 @@ Flags are used to determine the Region behavior. All players who have permission
 
 ***
 ### SIMPLE FLAGS ###
-You can set simple flags in your Region by using the **`/rg flag flag` command. There you can set one of these:
+You can set simple flags in your Region by using the **`/rg flag flag`** command. There you can set one of these:
 
 **[place](https://github.com/JimiIT92/UniverseGuard2/wiki/place)**
 

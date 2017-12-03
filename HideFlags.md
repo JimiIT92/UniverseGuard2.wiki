@@ -1,4 +1,4 @@
-### HIDE LOCATIONS ###
+### HIDE FLAGS ###
 
 This flag will hide the flags of the Region when showing the Region informations
 ### DEFAULT VALUE ###

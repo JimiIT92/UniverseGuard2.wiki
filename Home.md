@@ -20,5 +20,5 @@ Another good way to support the plugin is to report bugs in the Issues tab or, i
 
 Last, I've created a paypal link recently. Of course I'm not asking you to pay me and will NEVER do that, but I will appreciate a lot if you can pay me a coffee if you want to :) https://www.paypal.me/JimiIT92
 ***
-If you want to know when a new release is available than follow this project on the Official Sponge Ore page, or join the discuss on the Official Sponge page.
+If you want to know when a new release is available than follow this project on the Official Sponge Ore page, or join the discuss on the [Official Sponge page](http://bit.ly/UniverseGuard2).
 If you want to know more about this plugin than check this Wiki, or you can go to the [Region page](https://github.com/JimiIT92/UniverseGuard2/wiki/Region/) to start learning how to create your first Region!

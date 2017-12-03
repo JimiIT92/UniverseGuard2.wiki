@@ -1,4 +1,4 @@
-### CRAFTING TABLE ###
+### FURNACE ###
 
 This flag will handle the use of furnaces inside the Region
 ### DEFAULT VALUE ###

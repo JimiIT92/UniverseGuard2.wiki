@@ -12,7 +12,9 @@ Of course I don't want to miscredit the great work of other developers. This is 
 ### OK, YOU GOT ME. WHERE CAN I DOWNLOAD UNIVERSE GUARD 2? ###
 You can download UniverseGuard for free by following the link below. If you payed to download this plugin than you got scammed.
 
-**_UniverseGuard is available for Minecraft 1.10.2 and above here: https://forums.spongepowered.org/t/universe-guard-2-an-easy-to-use-world-protection-plugin/_**
+**_UniverseGuard is available for Minecraft 1.10.2 here: https://forums.spongepowered.org/t/universe-guard-2-an-easy-to-use-world-protection-plugin/_**
+
+Supports for latest versions will be added soon
 ### NICE WORK, HOW CAN I SHOW YOU SOME LOVE? ###
 The best way to show some support to the plugin is to suggest something to improve it. You can do this on the Official Sponge page or via PM.
 

@@ -91,6 +91,14 @@ You can allow or disable an interaction with some blocks in your Region by using
 
 **[furnace](https://github.com/JimiIT92/UniverseGuard2/wiki/furnace)**
 
+**[door](https://github.com/JimiIT92/UniverseGuard2/wiki/door)**
+
+**[sign](https://github.com/JimiIT92/UniverseGuard2/wiki/sign)**
+
+**[fencegate](https://github.com/JimiIT92/UniverseGuard2/wiki/fencegate)**
+
+**[trapdoor](https://github.com/JimiIT92/UniverseGuard2/wiki/trapdoor)**
+
 ### VEHICLE FLAGS ###
 You can allow or disable placing a vehicle in your Region by using the **`/rg flag vehicleplace`** command. 
 

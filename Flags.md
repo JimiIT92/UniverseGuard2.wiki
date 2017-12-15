@@ -68,6 +68,8 @@ You can set simple flags in your Region by using the **`/rg flag flag`** command
 
 **[hidemembers](https://github.com/JimiIT92/UniverseGuard2/wiki/hidemembers)**
 
+**[hideregion](https://github.com/JimiIT92/UniverseGuard2/wiki/hideregion)**
+
 **[sendchat](https://github.com/JimiIT92/UniverseGuard2/wiki/sendchat)**
 
 ### INTERACTS FLAGS ###

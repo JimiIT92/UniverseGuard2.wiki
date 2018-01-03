@@ -1,4 +1,4 @@
-### VINESGROWTH ###
+### VINES GROWTH ###
 
 This flag will handle the grow of vines inside the Region
 ### DEFAULT VALUE ###

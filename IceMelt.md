@@ -1,4 +1,4 @@
-### ICEMELT ###
+### ICE MELT ###
 
 This flag will handle the melting of ice inside the Region
 ### DEFAULT VALUE ###

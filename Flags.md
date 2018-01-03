@@ -72,6 +72,14 @@ You can set simple flags in your Region by using the **`/rg flag flag`** command
 
 **[sendchat](https://github.com/JimiIT92/UniverseGuard2/wiki/sendchat)**
 
+** [icemelt](https://github.com/JimiIT92/UniverseGuard2/wiki/icemelt)**
+
+** [vinesgrowth](https://github.com/JimiIT92/UniverseGuard2/wiki/vinesgrowth)**
+
+** [enter](https://github.com/JimiIT92/UniverseGuard2/wiki/enter)**
+
+** [exit](https://github.com/JimiIT92/UniverseGuard2/wiki/exit)**
+
 ### INTERACTS FLAGS ###
 You can allow or disable an interaction with some blocks in your Region by using the **`/rg flag interact`** command. There you can set one of these:
 

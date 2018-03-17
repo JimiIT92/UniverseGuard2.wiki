@@ -83,6 +83,8 @@ You can set simple flags in your Region by using the **`/rg flag flag`** command
 ### NON-SIMPLE FLAGS SPECIAL CASES ###
 Non-simple flags can be set using some special keywords specific for them. Those keywords are:
 * **all**: if set to true it will enable everything related to that flag (for example, set this to true to interacts will enable all interacts), else will disable everything related to that flag (for example, set this to false to interacts will disable all interacts). Except for mobs-flags this will override any previous value (for example, if painting interact was set to true and you set this to false, painting interact will be set to false too)
+* **allhostile**: this applies only to mob flags. If set to true will enable every mob flag related to hostile mobs, else it will disable
+* **allpassive**: this applies only to mob flags. If set to true will enable every mob flag related to neutral and peaceful mobs, else it will disable
 
 ### INTERACTS FLAGS ###
 You can allow or disable an interaction with some blocks in your Region by using the **`/rg flag interact`** command. There you can set one of these:

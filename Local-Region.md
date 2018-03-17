@@ -16,10 +16,10 @@ A Local Region can have a Spawn Location, so when players use the [/rg spawn](ht
 A Local Region can be held by some players, meaning that they will have all permissions inside that Region. This is useful if you want to make private Regions. You can add a member to a Region using the [/rg add](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-add) command or remove it using the [/rg remove](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-remove) command.
 
 ### GREETING MESSAGE ###
-A message that is displayed to a player when he enter the Region
+A message that is displayed to a player when he enter the Region. The region greeting message can be set using the [/rg greeting](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-greeting) command.
 
 ### FAREWELL MESSAGE ###
-A message that is displayed to a player when he leaves the Region
+A message that is displayed to a player when he leaves the Region. The region farewell message can be set using the [/rg farewell ](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-farewell) command.
 
 ### HOW TO CREATE A LOCAL REGION ###
 If you want to create a Local Region than you must follow these steps:

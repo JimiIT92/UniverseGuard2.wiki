@@ -20,6 +20,11 @@
 * [/rg command](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-command)
 * [/rg expand](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-expand)
 * [/rg flaginfo](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-flaginfo)
+* [/rg greeting](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-greeting)
+* [/rg farewell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-farewell)
+* [/rg copy](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-copy)
+* [/rg at](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-at)
+
 ### [Flags](https://github.com/JimiIT92/UniverseGuard2/wiki/flags)
 * [place](https://github.com/JimiIT92/UniverseGuard2/wiki/place)
 * [destroy](https://github.com/JimiIT92/UniverseGuard2/wiki/destroy)

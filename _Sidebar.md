@@ -21,6 +21,7 @@
 * [/rg command](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-command)
 * [/rg expand](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-expand)
 * [/rg here](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-here)
+* [/rg reload](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-reload)
 * [/rg flaginfo](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-flaginfo)
 * [/rg greeting](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-greeting)
 * [/rg farewell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-farewell)

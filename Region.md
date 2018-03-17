@@ -6,6 +6,7 @@ A Region is an area of the world that has its own flags and its own properties. 
 ***
 ### PROPERTIES ###
 Each Region, regardless of type, share some properties.
+* **_id_**: the ID of this Region
 * **_version_**: the version the Region has been created. Used fo updates
 * **_type_**: the type of the Region
 * **_name_**: the name of the Region. Used for the saved JSON file

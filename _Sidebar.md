@@ -27,6 +27,8 @@
 * [/rg farewell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-farewell)
 * [/rg copy](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-copy)
 * [/rg at](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-at)
+* [/rg set](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-set)
+* [/rg create](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-create)
 
 ### [Flags](https://github.com/JimiIT92/UniverseGuard2/wiki/flags)
 * [place](https://github.com/JimiIT92/UniverseGuard2/wiki/place)

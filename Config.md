@@ -25,6 +25,9 @@ Sets the default permissions used by UniverseGuard. These permissions are:
 * ### players ###
 Sets the default values used to handle some player properties. These values are:
 1. **unique_regions**: if this is set to true a player can be a member of only one Region. If it's set to false a player can be a member of many Regions
+* ### selector ###
+Sets values used to create the Region Selector
+1. **item**: set the item used as the Region Selector
 * ### timers ###
 Sets the default values to handle timer flags like hunger. These values are:
 1. **gamemode**: sets after how many seconds the game will check for the current gamemode of a player and decide if it must be changed or not 

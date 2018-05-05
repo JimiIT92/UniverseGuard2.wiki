@@ -1,5 +1,5 @@
 ### [Home](https://github.com/JimiIT92/UniverseGuard2/wiki)
-### [Configuration](https://github.com/JimiIT92/UniverseGuard2/Wiki/config)
+### [Configuration](https://github.com/JimiIT92/UniverseGuard2/wiki/config)
 ### [Commands](https://github.com/JimiIT92/UniverseGuard2/wiki/commands)
 * [/rg](https://github.com/JimiIT92/UniverseGuard2/wiki/rg)
 * [/rg save](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-save)

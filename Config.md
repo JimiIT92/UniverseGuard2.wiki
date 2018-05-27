@@ -25,6 +25,12 @@ Sets the default permissions used by UniverseGuard. These permissions are:
 * ### players ###
 Sets the default values used to handle some player properties. These values are:
 1. **unique_regions**: if this is set to true a player can be a member of only one Region. If it's set to false a player can be a member of many Regions
+2. **limit_player_regions**: if this is set to true a player can be a member of a maximum number of Regions. If it's set to false a player ca be a member of any Region. This only works if **unique_regions** is set to false
+3. **max_regions**: The maximum number of Regions a player can be member if **limit_player_regions** is set to true
+* ### regions ###
+1. **use_effects**: if this is set to true, Regions can apply potion effects to players.
+2. **limit_region_size**: if this is set to true, Regions can have a maximum size from one point to another
+3. **max_region_size**: sets the maximum size of a Region if **limit_region_size** is set to true
 * ### selector ###
 Sets values used to create the Region Selector
 1. **item**: set the item used as the Region Selector
@@ -33,3 +39,4 @@ Sets the default values to handle timer flags like hunger. These values are:
 1. **gamemode**: sets after how many seconds the game will check for the current gamemode of a player and decide if it must be changed or not 
 2. **hunger**: set after ho many seconds the game will check for the current hunger value of a player and decide if it must be restored or not
 3. **enter_flag**: set after how many milliseconds the game will check if a player can enter a Region and decide to allow him or not
+4. **effect**: set after how many milliseconds the game will check if a Region effect must be applied to a player. This only works if **use_effects** is set to true

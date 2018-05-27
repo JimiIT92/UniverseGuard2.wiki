@@ -1,4 +1,5 @@
 # **/rg effectadd** #
+THIS COMMAND IS ONLY AVAILABLE IN 1.12.2 VERSION!
 
 Add a potion effect to a Region
 

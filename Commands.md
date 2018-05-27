@@ -44,7 +44,7 @@ Commands are essentials to run all the functions of the plugin. Here you can fin
 
 **[/rg here](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-here)**
 
-**[/rg effectadd](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectadd)**
+**[/rg effectadd (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectadd)**
 
-**[/rg effectremove](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectremove)**
+**[/rg effectremove (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectremove)**
 ***

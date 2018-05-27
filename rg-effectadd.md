@@ -7,7 +7,7 @@ Add a potion effect to a Region
 
 ### COMMAND USAGE ###
 
-Add a potion effect to a Region. The effect must be specified using the format <modid>:<effect>, for example "minecraft:absorption"
+Add a potion effect to a Region. The effect must be specified using the format [modid]:[effect], for example "minecraft:absorption"
 
 ### PERMISSION ###
 You must have the  **ALL** permission to run this command

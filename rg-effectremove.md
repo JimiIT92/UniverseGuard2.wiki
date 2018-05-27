@@ -1,4 +1,5 @@
 # **/rg effectremove** #
+THIS COMMAND IS ONLY AVAILABLE IN 1.12.2 VERSION!
 
 Remove a potion effect to a Region
 

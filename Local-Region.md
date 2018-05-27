@@ -21,6 +21,11 @@ A message that is displayed to a player when he enter the Region. The region gre
 ### FAREWELL MESSAGE ###
 A message that is displayed to a player when he leaves the Region. The region farewell message can be set using the [/rg farewell ](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-farewell) command.
 
+### EFFECTS ###
+THIS FIELD IS ONLY AVAILABLE IN 1.12.2 VERSION!
+
+The list of potion effects the Region will apply to each player inside it. A Region effect can be added using the [/rg effectadd ](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectadd) command.
+
 ### HOW TO CREATE A LOCAL REGION ###
 If you want to create a Local Region than you must follow these steps:
 

@@ -29,6 +29,8 @@
 * [/rg at](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-at)
 * [/rg set](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-set)
 * [/rg create](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-create)
+* [/rg effectadd](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectadd)
+* [/rg effectremove](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectremove)
 
 ### [Flags](https://github.com/JimiIT92/UniverseGuard2/wiki/flags)
 * [place](https://github.com/JimiIT92/UniverseGuard2/wiki/place)
@@ -84,6 +86,9 @@
 * [vinesgrowth](https://github.com/JimiIT92/UniverseGuard2/wiki/vinesgrowth)
 * [enter](https://github.com/JimiIT92/UniverseGuard2/wiki/enter)
 * [exit](https://github.com/JimiIT92/UniverseGuard2/wiki/exit)
+* [trample](https://github.com/JimiIT92/UniverseGuard2/wiki/trample)
+* [pistons](https://github.com/JimiIT92/UniverseGuard2/wiki/pistons)
+* [shulkerboxes](https://github.com/JimiIT92/UniverseGuard2/wiki/shulkerboxes)
 ### [Regions](https://github.com/JimiIT92/UniverseGuard2/wiki/region)
 * [Local Region](https://github.com/JimiIT92/UniverseGuard2/wiki/Local-Region)
 * [Global Region](https://github.com/JimiIT92/UniverseGuard2/wiki/Global-Region)

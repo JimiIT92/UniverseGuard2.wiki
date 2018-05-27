@@ -1,5 +1,5 @@
 ### SHULKERBOXES ###
-
+AVAILABLE ONLY IN 1.12.2 VERSION
 This flag will handle the use of shulker boxes inside the Region
 
 ### DEFAULT VALUE ###

@@ -82,9 +82,9 @@ You can set simple flags in your Region by using the **`/rg flag flag`** command
 
 **[trample](https://github.com/JimiIT92/UniverseGuard2/wiki/trample)**
 
-**[pistons](https://github.com/JimiIT92/UniverseGuard2/wiki/pistons)**
+**[pistons (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/pistons)**
 
-**[shulkerboxes](https://github.com/JimiIT92/UniverseGuard2/wiki/shulkerboxes)**
+**[shulkerboxes (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/shulkerboxes)**
 
 ### NON-SIMPLE FLAGS SPECIAL CASES ###
 Non-simple flags can be set using some special keywords specific for them. Those keywords are:

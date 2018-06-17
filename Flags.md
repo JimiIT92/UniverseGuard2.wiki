@@ -86,6 +86,10 @@ You can set simple flags in your Region by using the **`/rg flag flag`** command
 
 **[shulkerboxes (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/shulkerboxes)**
 
+**[frostwalker(1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/frostwalker)**
+
+**[fishingpole(1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/fishingpole)**
+
 ### NON-SIMPLE FLAGS SPECIAL CASES ###
 Non-simple flags can be set using some special keywords specific for them. Those keywords are:
 * **all**: if set to true it will enable everything related to that flag (for example, set this to true to interacts will enable all interacts), else will disable everything related to that flag (for example, set this to false to interacts will disable all interacts). Except for mobs-flags this will override any previous value (for example, if painting interact was set to true and you set this to false, painting interact will be set to false too)
@@ -159,5 +163,7 @@ You can allow or disable a players making damage to a mob in your Region by usin
 You can allow or disable a mob dealing damage to players in your Region by using the **`/rg flag mobdamage`** command. 
 
 You can allow or disable a mob drop items on death in your Region by using the **`/rg flag mobdrop`** command. 
+
+You can allow or disable a mob interaction in your Region by using the **`/rg flag mobinteract`** command. 
 
 There isn't a list to choose from in this case, you can specify whatever entity you want. To specify a mob just type it's name or it's id. This has been done so non-vanilla entities can be handled as well.

@@ -26,6 +26,16 @@ THIS FIELD IS ONLY AVAILABLE IN 1.12.2 VERSION!
 
 The list of potion effects the Region will apply to each player inside it. A Region effect can be added using the [/rg effectadd ](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectadd) command.
 
+### VALUE ###
+THIS FIELD IS ONLY AVAILABLE IN 1.12.2 VERSION!
+
+Represents the ItemStack used to buy this Region
+
+### SOLD ###
+THIS FIELD IS ONLY AVAILABLE IN 1.12.2 VERSION!
+
+Sets if the Region has been sold
+
 ### HOW TO CREATE A LOCAL REGION ###
 If you want to create a Local Region than you must follow these steps:
 

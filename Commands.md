@@ -47,4 +47,15 @@ Commands are essentials to run all the functions of the plugin. Here you can fin
 **[/rg effectadd (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectadd)**
 
 **[/rg effectremove (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectremove)**
-***
+
+**[/rg setvalue (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-setvalue)**
+
+**[/rg removevalue (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removevalue)**
+
+**[/rg buy(1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-buy)**
+
+**[/rg sell(1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-sell)**
+
+**[/rg excludeblock (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-excludeblock)**
+
+**[/rg includeblock (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-includeblock)**

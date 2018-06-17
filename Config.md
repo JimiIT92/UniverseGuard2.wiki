@@ -30,7 +30,7 @@ Sets the default values used to handle some player properties. These values are:
 ### max_regions ###
 THIS SECTION AND THESE OPTIONS ARE AVAILABLE ONLY IN 1.12.2 VERSION!
 
-1. *****: specify the maximum number of Regions for players with the ** * ** permission
+1. **"*"**: specify the maximum number of Regions for players with the ** * ** permission
 2. **region**: specify the maximum number of Regions for players with the ** UniverseGuard's Region ** permission
 3. **all**: specify the maximum number of Regions for players with the ** UniverseGuard's ALL ** permission
 * ### regions ###

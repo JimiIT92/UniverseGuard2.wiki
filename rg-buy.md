@@ -1,4 +1,5 @@
 # **/rg buy** #
+THIS COMMAND IS ONLY AVAILABLE IN 1.12.2 VERSION!
 
 Buy a Region.
 

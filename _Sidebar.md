@@ -95,6 +95,9 @@
 * [trample](https://github.com/JimiIT92/UniverseGuard2/wiki/trample)
 * [pistons](https://github.com/JimiIT92/UniverseGuard2/wiki/pistons)
 * [shulkerboxes](https://github.com/JimiIT92/UniverseGuard2/wiki/shulkerboxes)
+* [frostwalker](https://github.com/JimiIT92/UniverseGuard2/wiki/frostwalker)
+* [fishingpole](https://github.com/JimiIT92/UniverseGuard2/wiki/fishingpole)
+
 ### [Regions](https://github.com/JimiIT92/UniverseGuard2/wiki/region)
 * [Local Region](https://github.com/JimiIT92/UniverseGuard2/wiki/Local-Region)
 * [Global Region](https://github.com/JimiIT92/UniverseGuard2/wiki/Global-Region)

@@ -27,6 +27,11 @@ Sets the default values used to handle some player properties. These values are:
 1. **unique_regions**: if this is set to true a player can be a member of only one Region. If it's set to false a player can be a member of many Regions
 2. **limit_player_regions**: if this is set to true a player can be a member of a maximum number of Regions. If it's set to false a player ca be a member of any Region. This only works if **unique_regions** is set to false. THIS OPTION IS AVAILABLE ONLY IN 1.12.2 VERSION!
 3. **max_regions**: The maximum number of Regions a player can be member if **limit_player_regions** is set to true. THIS OPTION IS AVAILABLE ONLY IN 1.12.2 VERSION!
+### max_regions ###
+THIS SECTION AND THESE OPTIONS ARE AVAILABLE ONLY IN 1.12.2 VERSION!
+1. ** * **: specify the maximum number of Regions for players with the ** * ** permission
+2. ** region **: specify the maximum number of Regions for players with the ** UniverseGuard's Region ** permission
+3. ** all**: specify the maximum number of Regions for players with the ** UniverseGuard's ALL ** permission
 * ### regions ###
 1. **use_effects**: if this is set to true, Regions can apply potion effects to players. THIS OPTION IS AVAILABLE ONLY IN 1.12.2 VERSION!
 2. **limit_region_size**: if this is set to true, Regions can have a maximum size from one point to another. THIS OPTION IS AVAILABLE ONLY IN 1.12.2 VERSION!

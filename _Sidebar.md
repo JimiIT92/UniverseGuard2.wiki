@@ -31,6 +31,12 @@
 * [/rg create](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-create)
 * [/rg effectadd](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectadd)
 * [/rg effectremove](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-effectremove)
+* [/rg setvalue](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-setvalue)
+* [/rg removevalue](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removevalue)
+* [/rg buy](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-buy)
+* [/rg sell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-sell)
+* [/rg excludeblock](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-excludeblock)
+* [/rg includeblock](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-includeblock)
 
 ### [Flags](https://github.com/JimiIT92/UniverseGuard2/wiki/flags)
 * [place](https://github.com/JimiIT92/UniverseGuard2/wiki/place)

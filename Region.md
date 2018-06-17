@@ -18,5 +18,6 @@ Each Region, regardless of type, share some properties.
 * **_explosions_**: the explosion flags of the Region
 * **_mobs_**: the mob flags of the Region
 * **_commands_**: the enabled or disabled commands of the Region
+* **_excluded_blocks (1.12.2 only)**: the list of blocks wiche the result of the flag and/or the destroy flag will be inverted
 
 You can see how to set these properties by looking at the [/rg flag](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-flag) command page

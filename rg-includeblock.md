@@ -1,4 +1,5 @@
 # **/rg excludeblock** #
+THIS COMMAND IS ONLY AVAILABLE IN 1.12.2 VERSION!
 
 Reset a block from being handled by the place and/or destroy flag in the Region.
 

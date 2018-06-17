@@ -1,4 +1,5 @@
 # **/rg removevalue** #
+THIS COMMAND IS ONLY AVAILABLE IN 1.12.2 VERSION!
 
 Removes a Region from being selled
 

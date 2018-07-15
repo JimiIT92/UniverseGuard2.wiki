@@ -37,6 +37,8 @@
 * [/rg sell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-sell)
 * [/rg excludeblock](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-excludeblock)
 * [/rg includeblock](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-includeblock)
+* [/rg removefarewell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removefarewell)
+* [/rg removegreeting](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removegreeting)
 
 ### [Flags](https://github.com/JimiIT92/UniverseGuard2/wiki/flags)
 * [place](https://github.com/JimiIT92/UniverseGuard2/wiki/place)

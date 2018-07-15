@@ -59,3 +59,7 @@ Commands are essentials to run all the functions of the plugin. Here you can fin
 **[/rg excludeblock (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-excludeblock)**
 
 **[/rg includeblock (1.12.2 only)](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-includeblock)**
+
+**[/rg removefarewell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removefarewell)**
+
+**[/rg removegreeting](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removegreeting)**

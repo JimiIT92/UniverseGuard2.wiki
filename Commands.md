@@ -63,3 +63,5 @@ Commands are essentials to run all the functions of the plugin. Here you can fin
 **[/rg removefarewell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removefarewell)**
 
 **[/rg removegreeting](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removegreeting)**
+
+**[/rg itemuse](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-itemuse)**

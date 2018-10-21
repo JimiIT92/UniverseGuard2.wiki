@@ -40,6 +40,7 @@
 * [/rg removefarewell](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removefarewell)
 * [/rg removegreeting](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-removegreeting)
 * [/rg itemuse](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-itemuse)
+* [/rg globalfor](https://github.com/JimiIT92/UniverseGuard2/wiki/rg-globalfor)
 
 ### [Flags](https://github.com/JimiIT92/UniverseGuard2/wiki/flags)
 * [place](https://github.com/JimiIT92/UniverseGuard2/wiki/place)

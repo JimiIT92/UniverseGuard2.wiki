@@ -16,7 +16,7 @@ Paremeters:
 By default you can add a player as a member of only one Region. However you can set the property **unique_regions** in the config file to false to allow players be members of more Regions
 
 ### PERMISSION ###
-You must have the **ALL** permission to run this command
+You must have the **REGION** permission to run this command
 
 ### COMMAND ALIASES ###
 This command can be also run with

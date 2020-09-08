@@ -12,7 +12,7 @@ Paremeters:
 * **_player_**: Specify the player to remove from the Region
 * **_region_**: Optional parameter. If you are not editing a Region you can still run this command by specifyng from wich Region the player will be removed
 ### PERMISSION ###
-You must have the **ALL** permission to run this command
+You must have the **REGION** permission to run this command
 
 ### COMMAND ALIASES ###
 This command can be also run with
